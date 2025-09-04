@@ -1,0 +1,27 @@
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+.container{
+  display: flex;
+  flex-direction: column;
+}
+.img-wrapper{
+  display: inline-flex;
+}
+.image {
+  width: 400px;
+  height: 400px;
+  max-width: 450px;
+  border-radius: 10px;
+}
+.title {
+  text-align: left;
+}
+.description {
+  width: 400px;
+  font-size: 1rem;
+  text-align: justify;
+}
